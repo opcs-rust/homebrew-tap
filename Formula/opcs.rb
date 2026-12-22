@@ -1,7 +1,6 @@
 class Opcs < Formula
   desc "Parse, check, and fake OPCS-4 procedure codes"
   homepage "https://opcs-rust.github.io/"
-  version "0.3.0"
   license any_of: [
     "MIT",
     "Apache-2.0",
@@ -11,6 +10,11 @@ class Opcs < Formula
     "OGL-UK-3.0",
     "CC-BY-SA-4.0",
   ]
+
+  head do
+    url "https://github.com/opcs-rust/opcs-rust.git", branch: "main"
+    depends_on "rust" => :build
+  end
 
   on_macos do
     on_arm do
@@ -32,11 +36,6 @@ class Opcs < Formula
       url "https://github.com/opcs-rust/opcs-rust/releases/download/v0.3.0/opcs-0.3.0-x86_64-unknown-linux-musl.tar.gz"
       sha256 "2add2f1a07a02d0f6db13160bb553ba130076926b6c1fd27a86b9cf46597113e"
     end
-  end
-
-  head do
-    url "https://github.com/opcs-rust/opcs-rust.git", branch: "main"
-    depends_on "rust" => :build
   end
 
   def install

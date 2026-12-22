@@ -27,7 +27,7 @@ opcs fake --count 3 --seed 42   # synthetic episodes
 
 The formula installs the prebuilt binary from the matching
 [release](https://github.com/opcs-rust/opcs-rust/releases). To release a new
-version, push its tag to opcs-rust, then change `version`, each `url`, and each
+version, push its tag to opcs-rust, then change each `url` and
 `sha256` in [`Formula/opcs.rb`](Formula/opcs.rb) to match its `SHA256SUMS`.
 
 opcs-rust is independent work, not affiliated with or endorsed by NHS
