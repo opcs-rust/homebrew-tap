@@ -1,8 +1,7 @@
 class Opcs < Formula
   desc "Parse, check, and fake OPCS-4 procedure codes"
   homepage "https://opcs-rust.github.io/"
-  url "https://static.crates.io/crates/opcs-cli/opcs-cli-0.3.0.crate"
-  sha256 "99c25743fa48d49d4535b8833e7d2a44c600d26b156d393afd79a1d005a22a47"
+  version "0.3.0"
   license any_of: [
     "MIT",
     "Apache-2.0",
@@ -12,16 +11,40 @@ class Opcs < Formula
     "OGL-UK-3.0",
     "CC-BY-SA-4.0",
   ]
-  head "https://github.com/opcs-rust/opcs-rust.git", branch: "main"
 
-  depends_on "rust" => :build
+  on_macos do
+    on_arm do
+      url "https://github.com/opcs-rust/opcs-rust/releases/download/v0.3.0/opcs-0.3.0-aarch64-apple-darwin.tar.gz"
+      sha256 "efbbf192c36319dd9abd6eb472e87b42b39e6ed1a5e85fa6bbaefdb65791440d"
+    end
+    on_intel do
+      url "https://github.com/opcs-rust/opcs-rust/releases/download/v0.3.0/opcs-0.3.0-x86_64-apple-darwin.tar.gz"
+      sha256 "126c4f9b356dd189ab8bbcee86dbc34e0628a79cd5190204f28d1d9f3b90df5e"
+    end
+  end
+
+  on_linux do
+    on_arm do
+      url "https://github.com/opcs-rust/opcs-rust/releases/download/v0.3.0/opcs-0.3.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "15372f16277b28807c7243ae76400f858cc7576804df083276bd4a2014010486"
+    end
+    on_intel do
+      url "https://github.com/opcs-rust/opcs-rust/releases/download/v0.3.0/opcs-0.3.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "2add2f1a07a02d0f6db13160bb553ba130076926b6c1fd27a86b9cf46597113e"
+    end
+  end
+
+  head do
+    url "https://github.com/opcs-rust/opcs-rust.git", branch: "main"
+    depends_on "rust" => :build
+  end
 
   def install
-    # The released crate is the package itself; a git checkout is the workspace.
-    path = build.head? ? "opcs-cli" : "."
-    # The published crate does not carry the workspace's release profile.
-    ENV["CARGO_PROFILE_RELEASE_OVERFLOW_CHECKS"] = "true"
-    system "cargo", "install", *std_cargo_args(path: path)
+    if build.head?
+      system "cargo", "install", *std_cargo_args(path: "opcs-cli")
+    else
+      bin.install "opcs"
+    end
   end
 
   test do
