@@ -18,23 +18,23 @@ class Opcs < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/opcs-rust/opcs-rust/releases/download/v0.3.1/opcs-0.3.1-aarch64-apple-darwin.tar.gz"
-      sha256 "a27b5110fb808df82e488a59b101131b99969675ee90bf225f4e9a7febe90bce"
+      url "https://github.com/opcs-rust/opcs-rust/releases/download/v0.4.0/opcs-0.4.0-aarch64-apple-darwin.tar.gz"
+      sha256 "eec1c566a21833ebef6c8e438e25667b1993627babf1803b974ccb6fbacd5aec"
     end
     on_intel do
-      url "https://github.com/opcs-rust/opcs-rust/releases/download/v0.3.1/opcs-0.3.1-x86_64-apple-darwin.tar.gz"
-      sha256 "e0d61333f97a4779868bc411f3b34d5d528d862c53b44f3819a0af5779fb818c"
+      url "https://github.com/opcs-rust/opcs-rust/releases/download/v0.4.0/opcs-0.4.0-x86_64-apple-darwin.tar.gz"
+      sha256 "d4fa1c79eb982d50f96712b1f66751f1b66f092e11b1d6f125f2f953c1d46752"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/opcs-rust/opcs-rust/releases/download/v0.3.1/opcs-0.3.1-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "5acd67dc1e14212b2845ac31b4cebf6e7ada9adc91ca46b74f90c38af9002227"
+      url "https://github.com/opcs-rust/opcs-rust/releases/download/v0.4.0/opcs-0.4.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "cdeb4a4345f80d06be1c8732fd237a124dc241998dfca72481096ef6da3036e4"
     end
     on_intel do
-      url "https://github.com/opcs-rust/opcs-rust/releases/download/v0.3.1/opcs-0.3.1-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "829b88141cab5bf7f1ba25b3e599a7c5f3a4c44ddc49b81daa3376d3ae7292b1"
+      url "https://github.com/opcs-rust/opcs-rust/releases/download/v0.4.0/opcs-0.4.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "a2dae5dac8cbf914873bb81dddfd6a3e6911ed8de7c0625b32813718dc9065c6"
     end
   end
 
