@@ -24,6 +24,8 @@ jobs:
         run: |
           set -euo pipefail
           command -v brew >/dev/null || eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
-          brew install opcs-rust/tap/opcs
+          brew install opcs-rust/tap/opcs 2>&1 | tee install.log
+          # Without a bottle, outdated Command Line Tools stop the install.
+          grep -q "Pouring opcs-" install.log
           brew test opcs-rust/tap/opcs
           brew audit --strict --online opcs-rust/tap/opcs

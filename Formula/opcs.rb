@@ -11,6 +11,14 @@ class Opcs < Formula
     "CC-BY-SA-4.0",
   ]
 
+  bottle do
+    root_url "https://github.com/opcs-rust/homebrew-tap/releases/download/opcs-0.4.3"
+    sha256 cellar: :any_skip_relocation, arm64_big_sur: "6568fb2eda01bb20e988c0f5cf572906c06c33eeedad149eedeebc1fc67cc084"
+    sha256 cellar: :any_skip_relocation, big_sur:       "65c7e0c4c82dc972b003bec1b3127535bc56dafa8df5c082b294874fb3399e8f"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "f6337e2ca8ef500e9608d3d4d9287ac567b0f6df615ff2492d9147fb6a8d30ab"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "98934f79c31ac87cce4260c9bf3fe575caade783ec8a96def1cffc6941c877b5"
+  end
+
   head do
     url "https://github.com/opcs-rust/opcs-rust.git", branch: "main"
     depends_on "rust" => :build

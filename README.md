@@ -25,10 +25,12 @@ opcs check Z94.2 M10.4
 opcs fake --count 3 --seed 42   # synthetic episodes
 ```
 
-The formula installs the prebuilt binary from the matching
-[release](https://github.com/opcs-rust/opcs-rust/releases). To release a new
-version, push its tag to opcs-rust, then change each `url` and
-`sha256` in [`Formula/opcs.rb`](Formula/opcs.rb) to match its `SHA256SUMS`.
+The formula installs a bottle: the prebuilt binary from the matching
+[release](https://github.com/opcs-rust/opcs-rust/releases), packaged for
+Homebrew, so it needs no developer tools. To release a new version, push its tag
+to opcs-rust, run its `bin/make-homebrew`, attach the bottles to a release
+`opcs-<version>` here, then push the new
+[`Formula/opcs.rb`](Formula/opcs.rb).
 
 opcs-rust is independent work, not affiliated with or endorsed by NHS
 England, and ships no OPCS-4 classification content.
