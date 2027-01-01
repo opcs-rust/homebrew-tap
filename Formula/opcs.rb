@@ -12,11 +12,11 @@ class Opcs < Formula
   ]
 
   bottle do
-    root_url "https://github.com/opcs-rust/homebrew-tap/releases/download/opcs-0.6.1"
-    sha256 cellar: :any_skip_relocation, arm64_big_sur: "3746d172789b64129c51ea4fe71cea8c3d311c38f17449662c939d64421d5840"
-    sha256 cellar: :any_skip_relocation, big_sur:       "4026de7a1d80a75988b5f137599cd3ba09615b1d897fc79febe360ab9e2b5a11"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "2ef18dd072104549ca3fd1200b9e91ec70f164ca1246761c20b4a8f11bb93452"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "8b4f655fe0c620269bf86226fd7b89a9bdc8a89dd9f8360dc959a371f7c444ce"
+    root_url "https://github.com/opcs-rust/homebrew-tap/releases/download/opcs-0.6.2"
+    sha256 cellar: :any_skip_relocation, arm64_big_sur: "fb043fdf5f10530cc73b0b2bfb691a67496a4d82f0f24fbb0e1818f6e00bc757"
+    sha256 cellar: :any_skip_relocation, big_sur:       "becbe4352c87de5f75648f702da853acda1b2f8a06acce91b40e621ca52991aa"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "1de6c71aca5e7045facfa42f6efd7e180a07042bb779cc51dbc90d6b9bdcd5be"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "c30008f084f392e1f6dec8496f7200aab51f90ebf0e85ff076b998f4940bee10"
   end
 
   head do
@@ -26,23 +26,23 @@ class Opcs < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/opcs-rust/opcs-rust/releases/download/v0.6.1/opcs-0.6.1-aarch64-apple-darwin.tar.gz"
-      sha256 "fd67bf2884045cedb02ba7907cab5d1dc0f4fbd50066def3b27a7d3d85867f60"
+      url "https://github.com/opcs-rust/opcs-rust/releases/download/v0.6.2/opcs-0.6.2-aarch64-apple-darwin.tar.gz"
+      sha256 "3fd30440b7b589c2214e6bffd22e356231c114fffb16b564cf88780bf8164e9d"
     end
     on_intel do
-      url "https://github.com/opcs-rust/opcs-rust/releases/download/v0.6.1/opcs-0.6.1-x86_64-apple-darwin.tar.gz"
-      sha256 "38076b183bdae101f08b6267df2101a52a19296c505c9558ff393c86e387a03f"
+      url "https://github.com/opcs-rust/opcs-rust/releases/download/v0.6.2/opcs-0.6.2-x86_64-apple-darwin.tar.gz"
+      sha256 "e5f93c3f19c72e28a34ec0bddc2819b1b696218650808a779dbb486b967a0044"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/opcs-rust/opcs-rust/releases/download/v0.6.1/opcs-0.6.1-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "65f07297c83093c498f6164c8fc8df2d2314a2d3671a77038a1b5da1222597d4"
+      url "https://github.com/opcs-rust/opcs-rust/releases/download/v0.6.2/opcs-0.6.2-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "39e05513453d7a0363cb0234e764753e48178fb46723019e72a96f188711720f"
     end
     on_intel do
-      url "https://github.com/opcs-rust/opcs-rust/releases/download/v0.6.1/opcs-0.6.1-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "a1e64cf2735f9aa8bfe81a8cf4589fd3f9db64aa70fd9259749ea9f0bdbc95c5"
+      url "https://github.com/opcs-rust/opcs-rust/releases/download/v0.6.2/opcs-0.6.2-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "cc1e706578b7531741146a2e902c8d10addbb96dc8b79f2778724ca05f1661ef"
     end
   end
 
